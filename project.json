@@ -1,0 +1,26 @@
+{
+  "overview": "Premium single-page website for Yard 64, a vibrant lounge bar and restaurant in Malad West, Mumbai. Features a dark luxury nightlife aesthetic with deep blacks, rich golds, and warm ambers. Showcases the venue's signature drinks, popular food, amenities, and contact details.",
+  "features": [
+    "Full-screen hero with tagline and reservation CTA",
+    "About section with venue story and highlights",
+    "Signature drinks showcase with 8+ cocktails",
+    "Popular food menu with prices",
+    "Amenities grid with 16 features",
+    "Gallery placeholder grid",
+    "Contact section with map, phones, and address",
+    "Sticky dark luxury navigation",
+    "Fully responsive for mobile, tablet, and desktop"
+  ],
+  "category": "showcase",
+  "tags": [
+    "restaurant",
+    "lounge",
+    "bar",
+    "nightlife",
+    "mumbai",
+    "hospitality",
+    "luxury",
+    "website"
+  ],
+  "last_updated": "2026-04-11T13:34:50.121Z"
+}

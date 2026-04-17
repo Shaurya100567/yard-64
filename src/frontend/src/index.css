@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Cormorant Garamond", serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-mono: "GeistMono", monospace;
+    --radius: 0.5rem;
+
+    --background: 0.12 0 0;
+    --foreground: 0.95 0 0;
+    --card: 0.18 0 0;
+    --card-foreground: 0.95 0 0;
+    --popover: 0.22 0 0;
+    --popover-foreground: 0.95 0 0;
+
+    --primary: 0.68 0.15 70;
+    --primary-foreground: 0.12 0 0;
+
+    --secondary: 0.2 0.01 0;
+    --secondary-foreground: 0.85 0 0;
+    --muted: 0.2 0.01 0;
+    --muted-foreground: 0.55 0 0;
+
+    --accent: 0.65 0.18 45;
+    --accent-foreground: 0.12 0 0;
+
+    --destructive: 0.6 0.22 25;
+    --destructive-foreground: 0.95 0 0;
+
+    --border: 0.24 0.02 70;
+    --input: 0.18 0 0;
+    --ring: 0.68 0.15 70;
+
+    --chart-1: 0.68 0.15 70;
+    --chart-2: 0.65 0.18 45;
+    --chart-3: 0.7 0.12 80;
+    --chart-4: 0.6 0.16 40;
+    --chart-5: 0.72 0.14 50;
+
+    --sidebar: 0.18 0 0;
+    --sidebar-foreground: 0.95 0 0;
+    --sidebar-primary: 0.68 0.15 70;
+    --sidebar-primary-foreground: 0.12 0 0;
+    --sidebar-accent: 0.65 0.18 45;
+    --sidebar-accent-foreground: 0.12 0 0;
+    --sidebar-border: 0.24 0.02 70;
+    --sidebar-ring: 0.68 0.15 70;
+  }
+
+  .dark {
+    --background: 0.12 0 0;
+    --foreground: 0.95 0 0;
+    --card: 0.18 0 0;
+    --card-foreground: 0.95 0 0;
+    --popover: 0.22 0 0;
+    --popover-foreground: 0.95 0 0;
+
+    --primary: 0.68 0.15 70;
+    --primary-foreground: 0.12 0 0;
+
+    --secondary: 0.2 0.01 0;
+    --secondary-foreground: 0.85 0 0;
+    --muted: 0.2 0.01 0;
+    --muted-foreground: 0.55 0 0;
+
+    --accent: 0.65 0.18 45;
+    --accent-foreground: 0.12 0 0;
+
+    --destructive: 0.6 0.22 25;
+    --destructive-foreground: 0.95 0 0;
+
+    --border: 0.24 0.02 70;
+    --input: 0.18 0 0;
+    --ring: 0.68 0.15 70;
+
+    --chart-1: 0.68 0.15 70;
+    --chart-2: 0.65 0.18 45;
+    --chart-3: 0.7 0.12 80;
+    --chart-4: 0.6 0.16 40;
+    --chart-5: 0.72 0.14 50;
+
+    --sidebar: 0.18 0 0;
+    --sidebar-foreground: 0.95 0 0;
+    --sidebar-primary: 0.68 0.15 70;
+    --sidebar-primary-foreground: 0.12 0 0;
+    --sidebar-accent: 0.65 0.18 45;
+    --sidebar-accent-foreground: 0.12 0 0;
+    --sidebar-border: 0.24 0.02 70;
+    --sidebar-ring: 0.68 0.15 70;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "GeistMono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .transition-medium {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .accent-border {
+    @apply border-accent;
+  }
+
+  .accent-border-thin {
+    @apply border-accent border-l-2;
+  }
+
+  .accent-frame {
+    @apply border border-accent/60 rounded-md;
+  }
+
+  .accent-underline {
+    @apply border-b-2 border-accent;
+  }
+
+  .gold-glow {
+    box-shadow: 0 0 20px rgba(173, 142, 74, 0.3);
+  }
+
+  .shadow-card {
+    box-shadow: 0 2px 12px oklch(0.05 0 0 / 0.6), 0 1px 3px
+      oklch(0.05 0 0 / 0.4);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 8px 32px oklch(0.05 0 0 / 0.7), 0 2px 8px
+      oklch(0.05 0 0 / 0.5);
+  }
+
+  .shadow-premium {
+    box-shadow: 0 0 0 1px oklch(0.68 0.15 70 / 0.2), 0 12px 48px
+      oklch(0.05 0 0 / 0.8), 0 4px 16px oklch(0.68 0.15 70 / 0.08);
+  }
+
+  .section-divider {
+    @apply border-t border-border;
+  }
+
+  .section-divider-accent {
+    @apply border-t-2 border-accent;
+  }
+
+  .card-elevated {
+    @apply bg-card shadow-elevated rounded-md border border-border;
+    border-color: oklch(var(--border) / 0.3);
+  }
+
+  .card-accent {
+    @apply bg-card shadow-card rounded-md border-l-4 border-accent;
+  }
+
+  .gallery-frame {
+    @apply rounded-md overflow-hidden border-2 shadow-card;
+    border-color: oklch(var(--accent) / 0.7);
+  }
+
+  .hover-lift {
+    @apply transition-smooth hover:-translate-y-1 hover:shadow-elevated;
+  }
+
+  .hover-accent {
+    @apply transition-smooth hover:border-accent;
+  }
+
+  /* Scale utility missing from Tailwind by default */
+  .group:hover .group-hover\:scale-108 {
+    transform: scale(1.08);
+  }
+
+  .scale-108 {
+    transform: scale(1.08);
+  }
+}
